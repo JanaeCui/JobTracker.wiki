@@ -101,7 +101,7 @@
       - I can type a specific club name in the search bar, 
          - So that I can view all available job cards by that specific company name, date and location  
 
-# Alarm
+## Alarm
 ### Read
 - As a logged in user, I want to be able to get an alarm when the interview is coming.
     - When I'm on the /jobs page:
