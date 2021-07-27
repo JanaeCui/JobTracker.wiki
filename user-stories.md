@@ -14,7 +14,7 @@
 - As a registered and unauthorized user I want to be able to log in to the website via a log-in form.
   - When I'm on the /login page:
     - I would like to be able to enter my username and password into a form.
-    - I would like to be redirected to the clubs page upon successful submission of the log-in form.
+    - I would like to be redirected to the jobs page upon successful submission of the log-in form.
         - So that I can start my management for the job searching status.
   - When I enter invalid data on the log-in form:
        - I would like to be notified of what data was invalid and I want the form to repopulate the valid data I've already entered (Not the password).
@@ -48,7 +48,7 @@
 - As a logged in user, I want to be able to edit a root board I made.
     - When I'm on the /jobs page:
         - I can click the root board itself to edit.
-            - So that I can revise the details of my club.
+            - So that I can revise the details of my root board.
 
 ### Delete
 - As a logged in user, I want to be able to delete a root board that I made.
@@ -72,7 +72,7 @@
 - As a logged in user, I want to be able to edit a job card I made.
     - When I'm on the /jobs page:
         - I can click the “edit” button.
-            - So that I can revise the details of my club.
+            - So that I can revise the details of my job info.
 ### Delete
 - As a logged in user, I want to be able to delete a job card that I made.
     - When I'm on the /jobs page:
@@ -96,10 +96,10 @@
 ## Search 
 
  ### Read
-  - As a logged in user, I want to be able to search clubs filtered by a specific club name.
+  - As a logged in user, I want to be able to search jobs filtered by a specific job name, date, location.
     - When I'm on the /jobs page:
-      - I can type a specific club name in the search bar, 
-         - So that I can view all available job cards by that specific company name, date and location  
+      - I can type a specific job's name, date, location in the search bar, 
+         - So that I can view all available job cards by that specific company name, date, and location  
 
 ## Alarm
 ### Read
