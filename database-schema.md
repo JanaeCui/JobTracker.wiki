@@ -1,1 +1,1 @@
-<img width="1196" alt="Screen Shot 2021-07-27 at 10 50 57 AM" src="https://user-images.githubusercontent.com/67615302/127203300-4a7e5a0a-55ad-4145-ba61-ed20a9fad2d7.png">
+<img width="1316" alt="Screen Shot 2021-08-06 at 9 42 00 AM" src="https://user-images.githubusercontent.com/67615302/128543874-4c1ed6f2-4e5f-4df2-a2c9-dde8250a51f3.png">
